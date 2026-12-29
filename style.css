@@ -27,3 +27,15 @@ th,td{border:1px solid #dadce0;padding:9px;text-align:left;vertical-align:top}th
 footer{border-top:1px solid #e0e0e0;color:#5f6368;font-size:14px;padding:24px 0}
 footer a{color:#3c4043;margin-right:14px}
 @media(max-width:760px){.grid{grid-template-columns:1fr}.hero h1,article h1{font-size:28px}}
+
+.breadcrumb{font-size:13px;color:#5f6368;margin:16px 0 10px}.breadcrumb a{font-weight:bold}
+article.page-article{background:#fff;border:1px solid #dadce0;border-radius:16px;padding:28px;box-shadow:none;max-width:860px;margin:0 auto 32px}
+article.page-article h1{font-size:26px;line-height:1.25;margin:8px 0 10px}
+article.page-article h2{font-size:18px;margin:24px 0 8px}
+article.page-article p,article.page-article li{font-size:14.5px;line-height:1.65}
+.taxonomy{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{background:#e8f0fe;border:1px solid #c2d7f7;color:#0b57d0;padding:5px 11px;border-radius:999px;font-weight:bold;font-size:13px}
+.chip-cat{background:#0b57d0;border-color:#0b57d0;color:#fff}
+.listen-btn{background:#0b57d0;color:#fff;border:0;border-radius:999px;padding:9px 16px;font-weight:bold;cursor:pointer;margin:6px 0 14px}
+.img-caption{font-size:13px;color:#5f6368;margin-top:4px}
+@media(max-width:620px){article.page-article{padding:20px}}
