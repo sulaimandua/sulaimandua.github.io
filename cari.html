@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cari Artikel | Sulaiman Dua</title><meta name="description" content="Cari 5000 artikel panduan kreator YouTube, FB Pro, TikTok, TikTok Affiliate, dan Shopee Affiliate di Sulaiman Dua."><link rel="stylesheet" href="style.css?v=20261229-4"></head><body>
+<header><div class="wrap"><div class="top"><div class="logo">S2</div><div><div class="brand">Sulaiman Dua</div><div class="tag">Kreator Video Pemula • YouTube • Facebook • TikTok</div></div></div>
+<nav><a href="index.html">Beranda</a><a href="youtube.html">YouTube</a><a href="fb-pro.html">FB Pro</a><a href="tiktok.html">TikTok</a><a href="tiktok-affiliate.html">TikTok Affiliate</a><a href="shopee-affiliate.html">Shopee Affiliate</a><a href="cari.html">🔍 Cari</a><a href="tentang.html">Tentang</a></nav></div></header>
+<main class="wrap"><section class="hero"><h1>Cari Artikel</h1><p>Ketik kata kunci, misalnya: hook, monetisasi, affiliate, live, thumbnail.</p>
+<div style="display:flex;gap:8px;flex-wrap:wrap"><input id="q" type="search" placeholder="Ketik kata kunci artikel..." style="flex:1;min-width:220px;padding:12px 14px;border:1px solid #dadce0;border-radius:999px;font-size:15px"><button id="btn" type="button" style="background:#0b57d0;color:#fff;border:0;border-radius:999px;padding:12px 22px;font-weight:bold;cursor:pointer">🔍 Cari Artikel</button></div>
+<p id="info" style="color:#5f6368"></p></section><div id="hasil"></div></main>
+<footer><div class="wrap"><a href="tentang.html">Tentang</a><a href="kontak.html">Kontak</a><a href="privasi.html">Privasi</a><a href="disclaimer.html">Disclaimer</a></div></footer>
+<div class="scroll-btns"><button type="button" aria-label="Naik ke atas" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button><button type="button" aria-label="Turun ke bawah" onclick="window.scrollTo({top:document.body.scrollHeight,behavior:'smooth'})">↓</button></div>
+<script>
+var data=[];
+fetch('search-index.json').then(function(r){return r.json()}).then(function(d){data=d;document.getElementById('info').textContent=data.length+' artikel siap dicari.';var q=new URLSearchParams(location.search).get('q');if(q){document.getElementById('q').value=q;cari();}});
+function cari(){var q=document.getElementById('q').value.trim().toLowerCase();var box=document.getElementById('hasil');var info=document.getElementById('info');
+ if(!q){info.textContent='Ketik kata kunci dulu ya, misalnya hook atau affiliate.';box.innerHTML='';return;}
+ var words=q.split(/\s+/);var res=data.filter(function(a){var t=(a.t+' '+a.c).toLowerCase();return words.every(function(w){return t.indexOf(w)>-1})});
+ info.textContent='Ditemukan '+res.length+' artikel untuk "'+q+'".';
+ box.innerHTML=res.slice(0,100).map(function(a){return '<section class="card"><div class="txt"><div class="cat">'+a.c+'</div><h2><a href="'+a.u+'">'+a.t+'</a></h2></div></section>'}).join('')+(res.length>100?'<p>Menampilkan 100 hasil pertama, persempit kata kuncinya ya.</p>':'');}
+document.getElementById('btn').addEventListener('click',cari);
+document.getElementById('q').addEventListener('keydown',function(e){if(e.key==='Enter')cari()});
+document.getElementById('q').addEventListener('input',cari);
+</script></body></html>
