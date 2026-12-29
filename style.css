@@ -65,3 +65,5 @@ article.page-article p,article.page-article li{font-size:14.5px;line-height:1.65
 .widget li a{color:#202124;font-weight:bold}
 .widget .count{color:#5f6368;font-weight:normal;float:right}
 @media(max-width:900px){.layout{grid-template-columns:1fr}.sidebar{position:static}}
+
+.scroll-btns{position:fixed;right:16px;bottom:16px;display:flex;flex-direction:column;gap:8px;z-index:99}.scroll-btns button{width:46px;height:46px;border:0;border-radius:50%;background:linear-gradient(135deg,#0b57d0,#4285f4);color:#fff;font-size:22px;font-weight:bold;cursor:pointer;box-shadow:0 4px 14px rgba(11,87,208,.45);transition:transform .15s}.scroll-btns button:hover{transform:scale(1.12)}
