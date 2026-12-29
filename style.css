@@ -55,3 +55,13 @@ article.page-article p,article.page-article li{font-size:14.5px;line-height:1.65
 .section-title{font-size:22px;margin:26px 0 6px}
 @media(max-width:900px){.grid3{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:620px){.grid3{grid-template-columns:1fr}}
+
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:20px;align-items:start}
+.sidebar{position:sticky;top:16px;display:flex;flex-direction:column;gap:16px}
+.widget{border:1px solid #dadce0;border-radius:14px;padding:14px;background:#fff}
+.widget h3{margin:0 0 10px;font-size:17px;color:#0b57d0}
+.widget ul{list-style:none;margin:0;padding:0}
+.widget li{padding:8px 0;border-top:1px solid #f1f3f4;font-size:14px;line-height:1.4}
+.widget li a{color:#202124;font-weight:bold}
+.widget .count{color:#5f6368;font-weight:normal;float:right}
+@media(max-width:900px){.layout{grid-template-columns:1fr}.sidebar{position:static}}
